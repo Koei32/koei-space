@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <!-- Creator: CorelDRAW X7 -->
-<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="2.425in" height="2.425in" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
-viewBox="0 0 149 149"
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="0.853339in" height="0.853339in" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 48 48"
  xmlns:xlink="http://www.w3.org/1999/xlink">
  <defs>
   <style type="text/css">
    <![CDATA[
-    .str0 {stroke:#373435;stroke-width:0.18493}
-    .fil1 {fill:none}
-    .fil0 {fill:#FEFEFE;fill-rule:nonzero}
+    .fil0 {fill:#060009}
+    .fil1 {fill:#FEFEFE;fill-rule:nonzero}
    ]]>
   </style>
  </defs>
  <g id="Layer_x0020_1">
   <metadata id="CorelCorpID_0Corel-Layer"/>
-  <polygon class="fil0 str0" points="40,22 55,22 55,86 56,86 67,74 88,54 106,54 77,83 110,127 91,127 66,92 55,101 55,127 40,127 "/>
-  <rect class="fil1" width="149" height="149"/>
+  <rect class="fil0" width="48.0392" height="48.0392" rx="2" ry="2"/>
+  <path class="fil1" d="M13 13c0,0 0,0 0,0l0 22c0,0 0,0 0,0l6 0c0,0 1,0 1,0l0 -5 2 0 4 5c1,0 1,0 1,0l8 0c0,0 0,0 0,0 0,0 0,0 0,0l-9 -8 9 -8c0,0 0,0 0,-1 0,0 0,0 0,0l-8 0c0,0 0,0 -1,1l-5 5 -1 0 0 -11c0,0 -1,0 -1,0l-6 0z"/>
  </g>
 </svg>
