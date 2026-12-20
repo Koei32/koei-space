@@ -13,6 +13,16 @@
     <Navbar />
     <Footer />
 </div>
+<!--  -->
+<p style="color: white">hi exstacy colon three</p>
+<img src="bean.png" alt="bean" />
+<p style="color: magenta">hi bean</p>
+<p style="color: turquoise">hi akhriman</p>
+<img
+    src="koeispace.gif"
+    alt="koei.space 88x31"
+    title="epic 88x31 courtesy of deko"
+/>
 
 <style>
     .wrapper {
